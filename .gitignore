@@ -1,0 +1,11 @@
+.DS_Store
+
+# Compiled binaries
+datum/datum
+rodneCislo/rodneCislo
+soustavy-2/soustavy
+zlomek-3/zlomek
+
+# Build directories
+build/
+cmake-build-*/
